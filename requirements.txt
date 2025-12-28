@@ -1,0 +1,13 @@
+# Core Data Libraries
+pandas==1.5.3
+numpy==1.26.4
+
+# Machine Learning / Recommendation
+scikit-surprise==1.1.3
+
+# Optional: If you want to build a web UI later
+streamlit==1.34.0
+
+# Notebook Support (Optional)
+ipykernel
+jupyter
